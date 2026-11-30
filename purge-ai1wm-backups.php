@@ -2,8 +2,9 @@
 /**
  * Plugin Name: Purge AI1WM Backups
  * Description: Automatically deletes All-in-One WP Migration backups (.wpress) once the time you set has passed. Set the time under Settings → Purge AI1WM Backups. Not an official ServMask extension.
- * Version:     1.5.0
+ * Version:     1.5.1
  * Author:      Diagurity
+ * Author URI:  https://diagurity.com/wp-plugins/
  * License:     GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: purge-ai1wm-backups
@@ -52,7 +53,7 @@ defined( 'ABSPATH' ) || exit;
 if ( defined( 'WPRESS_PURGE_LOADED' ) ) {
 	return;
 }
-define( 'WPRESS_PURGE_LOADED', '1.5.0' );
+define( 'WPRESS_PURGE_LOADED', '1.5.1' );
 
 /*
  * 画面の文言は英語で書き、日本語は languages/ の翻訳ファイルに置く。
